@@ -3,215 +3,179 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/aman-khan-4337741a0"><img src="https://img.shields.io/badge/LinkedIn-Aman_Khan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:amankhanofficial24@gmail.com"><img src="https://img.shields.io/badge/Email-amankhanofficial24-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <img src="https://img.shields.io/badge/Based_in-UAE-071729?style=for-the-badge&labelColor=d6ad68" alt="Based in UAE">
-  <img src="https://img.shields.io/badge/Status-Open_to_opportunities-2ea44f?style=for-the-badge" alt="Open to opportunities">
+  <a href="https://www.linkedin.com/in/aman-khan-4337741a0"><img src="https://img.shields.io/badge/LinkedIn-Aman_Khan-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:amankhanofficial24@gmail.com"><img src="https://img.shields.io/badge/Email-amankhanofficial24%40gmail.com-071729?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-<h3 align="center">QA Lead · Product Owner · Product Analyst · Airline distribution</h3>
+**QA Engineer and Product Owner in airline distribution, based in the UAE.** I have five years in airline technology, from L2 travel-tech support on Amadeus, Sabre and Galileo to owning QA and the product backlog for a B2B platform. That platform sells airline tickets across the GCC, the UK and Africa, and I lead three QA sub-teams on it.
 
-<p align="center">
-I turn GDS, NDC and low-cost carrier APIs into bookings that fly, and I prove where the fault is when they don't.
-</p>
+This profile is a technical portfolio. It's organised around the four things I bring to an airline or travel-tech team:
+
+| [Airline domain](#1-airline-domain) | [APIs and integrations](#2-apis-and-integrations) | [Product delivery](#3-product-delivery) | [Code](#4-code) |
+|---|---|---|---|
+| Booking models, fare rules, servicing, IROPS | 16 airlines across GDS, NDC and LCC direct APIs | Requirements to go-live, with UAT and release gates | Working systems that encode airline rules |
 
 ---
 
-## ✈️ Boarding pass
+## 1. Airline domain
 
-```text
-PASSENGER   KHAN / AMAN MR            FROM   DXB  Dubai
-ROLE        QA Lead · Product Owner   TO     NXT  Your team
-CLASS       Airline technology        SEAT   QA · PO
-EXPERIENCE  5 years                   STATUS CLEARED FOR BOARDING
+**One trip, three booking models.** I build and test booking creation and the full servicing flow (shop, price, book, ticket, void, refund, reissue, ancillaries) in every major format.
+
+```mermaid
+flowchart LR
+  subgraph LCC["LCC · cart model"]
+    L1[Search fares + bundles] --> L2[Cart: seats, bags, SSRs] --> L3[Payment] --> L4[PNR / confirmation] --> L5[Modify · cancel by fare rules]
+  end
+  subgraph NDC["NDC · ONE Order / Order ID"]
+    N1[AirShopping] --> N2[OfferPrice] --> N3[OrderCreate] --> N4[OrderRetrieve] --> N5[OrderChange · OCN · refund]
+  end
+  subgraph GDS["GDS · PNR model"]
+    G1[Availability / fare quote] --> G2[Sell segments + SSRs] --> G3[PNR + stored fare] --> G4[Ticket / EMD] --> G5[Queues · schedule change · reissue]
+  end
 ```
 
-I've spent 5 years in airline technology. I started in L2 travel-tech support (booking, ticketing, pricing and schedule-change issues on Amadeus, Sabre and Galileo). Today I lead QA and own the product backlog for a B2B platform that sells airline tickets across the **GCC, the UK and Africa**.
-
-I take airline integrations from onboarding to go-live: requirements, API testing, database validation and UAT. I work root causes with developers and airline tech teams, and I own the release sign-off. Lately I've been building **AI tools** that remove the manual work from travel operations.
-
----
-
-## 📊 By the numbers
-
-<p align="center">
-  <img src="https://img.shields.io/badge/5-years_in_airline_tech-071729?style=for-the-badge&labelColor=d6ad68" alt="5 years">
-  <img src="https://img.shields.io/badge/16-airlines_integrated_%26_tested-071729?style=for-the-badge&labelColor=d6ad68" alt="16 airlines">
-  <img src="https://img.shields.io/badge/6-GDS_%26_NDC_platforms-071729?style=for-the-badge&labelColor=d6ad68" alt="6 platforms">
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/−40%25-manual_regression_effort-071729?style=for-the-badge&labelColor=d6ad68" alt="-40% regression effort">
-  <img src="https://img.shields.io/badge/−30%25-average_defect_fix_time-071729?style=for-the-badge&labelColor=d6ad68" alt="-30% defect fix time">
-  <img src="https://img.shields.io/badge/95%25+-UAT_pass_rate-071729?style=for-the-badge&labelColor=d6ad68" alt="95%+ UAT pass rate">
-  <img src="https://img.shields.io/badge/87×18-airline_capability_matrix-071729?style=for-the-badge&labelColor=d6ad68" alt="87x18 capability matrix">
-</p>
-
----
-
-## 🛫 Departures: airline integrations
-
-| Flight | Airline | Integration | Status |
-|:---:|---|---|:---:|
-| **GF** | Gulf Air | NDC 21.3 full flow · reissue | 🟢 GO-LIVE |
-| **MS** | EgyptAir | NDC 21.3 full flow | 🟢 GO-LIVE |
-| **SM** | Air Cairo | NDC 21.3 full flow | 🟢 GO-LIVE |
-| **EK** | Emirates | NDC auto-refund · configuration | 🔵 RELEASED |
-| **SQ** | Singapore Airlines | NDC hold and release · baggage | 🔵 RELEASED |
-| **RX** | Riyadh Air | NDC end to end · corporate code | 🟡 PILOT |
-| **WY** | Oman Air | NDC configuration · loyalty fields | ✅ TESTED |
-| **FZ** | flydubai `LCC` | Direct API: quote, cart, PNR, payment | 🟢 LIVE |
-| **G9** | Air Arabia `LCC` | API bundles and SSRs | 🟢 LIVE |
-| **XY** | flynas `LCC` | Direct API · booking flow | 🟢 LIVE |
-| **F3** | flyadeal `LCC` | Direct API · booking flow | 🟢 LIVE |
-| **QP** | Akasa Air `LCC` | Loyalty field validation | ✅ VALIDATED |
-| **EY** | Etihad | API conformance | ⚪ CONFORMANCE |
-| **IX** | Air India Express `LCC` | API conformance | ⚪ CONFORMANCE |
-| **OV** | SalamAir `LCC` | API conformance | ⚪ CONFORMANCE |
-| **PA** | AirBlue `LCC` | API conformance | ⚪ CONFORMANCE |
-
-**Platforms:** Amadeus · Sabre · Travelport Galileo (GDS) · Accelya · TPConnects (NDC aggregators) · Farelogix (NDC)
-
----
-
-## 📣 Attention please: currently boarding
-
-> **🟡 Riyadh Air NDC: pilot agent.** One of the first people to test Riyadh Air's NDC booking API end to end (shop → price → create order → void → refund → reissue). Now testing the RX corporate code integration as a pilot agency.
-
-| In test | What I verify |
+| Booking model | Where I've worked with it |
 |---|---|
-| **PNR journey verification** | Pre-SSR, post-SSR, refund and reissue on the same PNR, first in test and again on production credentials. PNR, ticket and SSR data must match at every step. |
-| **NDC Order Change Notifications** | The OCN is received, matched to the right order, and changed flights, times and statuses are applied so our booking matches the airline's order. |
-| **GDS auto-queue management** | Queued bookings are picked up automatically and routed to the right action, with nothing missed or processed twice. |
-| **Fare rule MCP: Galileo & Sabre** | Part of integrating a fare rule MCP so AI tools can read GDS fare rules. I check that change, refund and no-show conditions match the GDS. |
+| **GDS / PNR** | Amadeus · Sabre · Travelport Galileo |
+| **NDC Order (ONE Order, Order ID)** | IATA NDC 21.3 offer and order flows, including Order Change Notifications |
+| **NDC aggregators** | Amadeus NDC-X · Accelya · TPConnects · Farelogix |
+| **Direct NDC airlines** | Emirates · Lufthansa · Oman Air · Gulf Air · EgyptAir · Air Cairo · Singapore Airlines and more |
+| **LCC cart model / direct APIs** | flydubai · Air Arabia · Air India Express · SpiceJet · AJet · Mahan Air · flynas · flyadeal and more |
+
+**What I know in depth**
+
+| Area | Topics |
+|---|---|
+| Reservations and ticketing | PSS · DCS · PNR, ticket and EMD · coupon status · SSRs · fare brands and bundles |
+| Fare rules | Change, cancellation, refund and no-show conditions · time windows before and after departure · per-sector vs per-journey charges · zone and direction-based LCC fees |
+| Servicing and disruption | IROPS · schedule changes · involuntary refunds and reissues · NDC Order Change Notifications · GDS queue handling |
+
+---
+
+## 2. APIs and integrations
+
+**How I test an airline integration.** Every flow is proven at three levels: the API payload, the database and the screen the agent sees.
+
+```text
+1  Contract     request/response against the spec (NDC 21.3 schema, GDS/LCC API docs)
+2  Journey      shop → price → book → ticket → void / refund / reissue, plus pre- and post-booking SSRs
+3  Data         SQL checks that PNR, ticket, fare and markup match across database, API and UI
+4  Change       schedule changes, OCNs and queues applied correctly to the booking
+5  Production   the same journey re-verified after the switch to production credentials
+```
+
+| Airline | Integration | Status |
+|---|---|---|
+| Gulf Air (GF) · EgyptAir (MS) · Air Cairo (SM) | NDC 21.3 full flow, including reissue (GF) | Live |
+| Emirates (EK) | NDC auto-refund and configuration | Released |
+| Singapore Airlines (SQ) | NDC hold and release, baggage | Released |
+| Oman Air (WY) · Akasa Air (QP) | NDC configuration, loyalty field validation | Tested |
+| flydubai (FZ) · Air Arabia (G9) · flynas (XY) · flyadeal (F3) | LCC direct APIs: quote, bundles, SSRs, PNR, payment | Live |
+| Etihad (EY) · Air India Express (IX) · SalamAir (OV) · AirBlue (PA) | API conformance | Conformance |
+
+**Root cause, not just reports.** These are defects I evidenced from payloads and logs and escalated, each confirmed by the airline and taken up for a fix:
+- a segment-status sync fault on an NDC connection, where one carrier cancelled its leg while the itinerary still showed as confirmed;
+- flight times that changed between OfferPrice and OrderCreate. I also added a check that priced segment times must equal ordered times;
+- wrong baggage allowance and disclosures returned during a promotional fare period.
+
+Also in test: GDS auto-queue management, and a **fare rule MCP for Travelport Galileo and Sabre** so AI tools can read GDS fare rules.
+
+---
+
+## 3. Product delivery
+
+| 5 years | 16 airlines | −40% | −30% | 95%+ |
+|:---:|:---:|:---:|:---:|:---:|
+| in airline technology | integrated and tested | manual regression effort (automated suites in Azure DevOps Pipelines) | average defect fix time | UAT pass rate with business users |
+
+**Release flow I run with three QA sub-teams.** Nothing goes live without clearing every gate, and each fix ships with a regression test.
+
+```mermaid
+flowchart LR
+  A["Gate 1 · Connector<br/>airline API level"] --> B["Gate 2 · Platform<br/>portal layer"] --> C["Gate 3 · QC<br/>end-to-end journeys"] --> D["Live<br/>monitoring + regression"]
+```
+
+**Product ownership:** I own requirements, PRDs and the backlog for the B2B portal, from airline onboarding to go-live. An 87 × 18 airline capability matrix decides where test coverage goes.
 
 <details>
-<summary><b>📨 Airline notices: defects I found, evidenced and escalated</b></summary>
+<summary><b>Product concepts I've designed</b></summary>
 <br>
 
-**EK + FZ connection via Emirates NDC: critical, fix confirmed by the airline**
-On an EK + FZ connection, EK kept the itinerary confirmed while flydubai had moved its leg to UC and cancelled it. The passenger flew leg 1 and was denied boarding on leg 2. I proved nothing had changed on our side after booking, compared segment status on both carriers from the logs, and raised it with the airline. The airline confirmed a sync issue on NDC connections and gave a fix date.
+These are concepts and requirement sets, not public code.
 
-**Etihad NDC: flight times changed between OfferPrice and OrderCreate (high, raised with the airline)**
-Same flight, same date, but the times priced weren't the times in the created order. I isolated the shift to the airline's OrderCreate response and sent both payloads with logs. I also added a check that priced segment times must equal ordered times.
-
-**Air Cairo NDC via TPConnects: wrong baggage during a promo fare (high, taken up for a fix)**
-During a promotion the API returned the wrong baggage allowance and disclosures. I compared them with the airline's published promo rules and escalated through TPConnects. The airline confirmed the issue and took it up for a fix.
+| Concept | Problem → solution | Stage |
+|---|---|---|
+| Zone-Based Cheap Route Finder | Single-provider search misses cheaper combinations → combine one-way fares across airlines and providers (virtual interlining), pre-cached by zone, with minimum connecting time rules | Design handed to the dev team: 18-sheet data workbook, wireframes, interactive demo |
+| Fare-Drop Monitoring | Fare drops after ticketing are missed money → watch issued GDS tickets and alert OPS when the saving clears AED 200 after reissue charges | Proposed |
+| OPS MidOffice Portal | OPS work is buried among confirmed tickets → shared action queues for failed bookings, reissue and SSR requests, plus a manager workload view | Requirements written, demo built |
+| AI WhatsApp Lead Generator | Travel enquiries need manual qualifying → AI qualifies them on the Meta WhatsApp Cloud API | In build |
 
 </details>
 
 ---
 
-## 🛠️ Systems on board
+## 4. Code
 
-| | |
-|---|---|
-| 🔌 **API testing** | REST and SOAP in Postman, the full IATA NDC 21.3 flow (AirShopping → OfferPrice → OrderCreate → OrderRetrieve → OrderChange), GDS and LCC APIs |
-| 🗄️ **Database validation** | SQL that proves booking, PNR, ticket, fare and markup data match across the database, API and screen |
-| 🐞 **Root cause, not just reports** | Triage in Azure DevOps and JIRA; I work the cause through with developers and airline tech teams |
-| 🔁 **After the booking** | Schedule changes and IROPS, order change notifications, voids, refunds and reissues as airlines send them |
-| 📋 **Product ownership** | Requirements, PRDs and backlog for the B2B portal, from airline onboarding to go-live |
-| 🧭 **Strategy and UAT** | Release test plans, UAT with business users, and leading three QA sub-teams |
+I write code to turn airline rules into systems that behave correctly when things go wrong.
 
-### 🛬 Flight profile: my release flow
+### [Travel_agent_AI](https://github.com/Amaan-KhanOfficial24/Travel_agent_AI): booking engine with fare-change recovery
+A full-stack AI travel agent on the Duffel test API: search, price check, booking, and recovery when the fare changes, disappears or the airline confirms late. A Gemini assistant searches and checks prices through tool calls. A grounding guard blocks any price the tools did not return.
 
-```text
- TAXI · GATE 01        TAKE-OFF · GATE 02       CLIMB · GATE 03        CRUISE · CLEARED
- ┌─────────────┐       ┌─────────────┐          ┌─────────────┐        ┌─────────────┐
- │  Connector  │ ────▶ │  Platform   │  ─────▶  │ QC end to   │ ─────▶ │    Live     │
- │ API level   │       │ portal layer│          │ end journeys│        │ + regression│
- └─────────────┘       └─────────────┘          └─────────────┘        └─────────────┘
+`TypeScript` `Express` `React` `PostgreSQL` `Gemini API` `Duffel API` `Vitest` `Playwright` `GitHub Actions`
+
+The booking is a state machine, and every transition is a conditional update, so two clicks or two servers can never move the same booking:
+
+```ts
+const ALLOWED: Record<BookingState, BookingState[]> = {
+  REPRICING:         ['ORDERING', 'RECOVERY', 'NEEDS_ATTENTION'],
+  ORDERING:          ['TICKETED', 'CONFIRMING', 'RECOVERY', 'FAILED', 'NEEDS_ATTENTION'],
+  CONFIRMING:        ['TICKETED', 'NEEDS_ATTENTION'],   // 202 / timeout: look it up, never re-send
+  RECOVERY:          ['AWAITING_APPROVAL', 'FAILED', 'NEEDS_ATTENTION'],
+  AWAITING_APPROVAL: ['REPRICING', 'CANCELLED', 'FAILED'],
+  // ...
+};
 ```
-Nothing goes live without clearing every gate. Each fix ships with a regression test.
 
----
+When a fare disappears, the replacement rule is deterministic, never the AI's judgement, because it decides what the customer pays for:
 
-## 🧳 Baggage manifest: skills and tools
+```ts
+if (candidate.cabin !== original.cabin) return false;
+if (candidate.baggage.checked < original.baggage.checked) return false; // never silently drop bags
+// same origin, destination and date, within 3 hours, no extra stops
+```
 
-**Testing**
-`Manual & functional` `Regression` `Integration` `End-to-end` `UAT` `Test plans` `Defect triage` `Root cause analysis`
+### Fare Rules AI: reissue and refund charges from live airline rules · *private, demo on request*
+A personal project, now adopted as a concept by my company to model around its own booking and OPS process. Many LCCs publish fare rules only on their websites, with no refund or reissue API. This agent reads the rules **live from the airline's official site**, reads the ticket copy, and calculates charges by fare type, sector, travel date and passenger count.
 
-**APIs and data**
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=databricks&logoColor=white)
-![REST](https://img.shields.io/badge/REST-071729?style=flat)
-![SOAP/XML](https://img.shields.io/badge/SOAP_/_XML-071729?style=flat)
-![IATA NDC 21.3](https://img.shields.io/badge/IATA_NDC-21.3-d6ad68?style=flat&labelColor=071729)
-![Amadeus](https://img.shields.io/badge/Amadeus-1B69B6?style=flat)
-![Sabre](https://img.shields.io/badge/Sabre-E50000?style=flat)
-![Travelport](https://img.shields.io/badge/Travelport_Galileo-5A2D82?style=flat)
+**Design principle: AI reads, code calculates.** Gemini extracts the rule windows as structured JSON. A plain calculator applies them, quotes the airline sentence behind every amount, and states a reason whenever a manual check is needed.
 
-**Airline domain**
-`PSS` `DCS` `IROPS` `PNR · ticket · EMD` `Coupon status` `SSRs` `Fare brands` `Fare rules` `Reissue & refund` `Schedule changes` `NDC OCN` `Queue management`
+`JavaScript` `Gemini API (URL context)` `SheetJS`
 
-**Delivery, cloud and AI**
-![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat&logo=azuredevops&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
-![Scrum](https://img.shields.io/badge/Agile_/_Scrum-009FDA?style=flat&logo=scrumalliance&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat&logo=googlegemini&logoColor=white)
-![Python](https://img.shields.io/badge/Python_reports-3776AB?style=flat&logo=python&logoColor=white)
+**Languages and tools**
 
-**Languages**
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat&logo=dotnet&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
-
----
-
-## 📒 Flight log: what I've built
-
-### 🤖 AI Fare Rules Agent: personal project *(code private, demo on request)*
-
-Many low-cost carriers have no API for reissue, refund or fare rules, so every change or refund question becomes an email to the OPS team. This agent puts the fare rules and the change and refund charges straight onto the booking.
-
-| ~70% | Up to ~70% | Portal, not email |
-|:---:|:---:|:---:|
-| of our LCC airlines have no reissue or refund API; the agent covers them | fewer OPS emails during mass disruption or spikes in OPS work | agents see the rules and charges directly on the B2B portal |
-
-1. Reads the booking: airline, fare type or fare basis, route, dates and passengers.
-2. Reads that airline's fare rules live from its official website or fare-rule documents.
-3. AI extracts the change, cancellation, refund and no-show conditions and stores them against the booking once the ticket is issued.
-4. Plain code calculates the charges for the sector, date and passenger count, and quotes the airline rule behind every amount.
-
-`JavaScript` `Gemini API` `URL context` · *AI reads, code calculates.*
-
-<details>
-<summary><b>More from the flight log</b></summary>
-<br>
-
-| Log | Project | What it does | Status |
-|:---:|---|---|---|
-| 02 | **Zone-Based Cheap Route Finder** | Finds cheaper itineraries by combining separate one-way fares across airlines and providers (virtual interlining). Fares are pre-cached by zone, and combinations are built through hubs within minimum connecting time rules. | Full design shared with dev team: 18-sheet master data workbook, wireframes, interactive "search engine X-ray" demo |
-| 03 | **Fare-Drop Monitoring** | Watches issued GDS tickets for price drops on the same airline, route and baggage, and alerts OPS when the saving still clears AED 200 after reissue charges | Concept proposed |
-| 04 | [**AI Travel Agent**](https://github.com/Amaan-KhanOfficial24/Travel_agent_AI) | Books flights from a plain-language request: search → quote → revalidate → book → recover if the fare changes → approve → pay → ticket | Working TypeScript prototype on sandbox APIs |
-| 05 | **OPS MidOffice Portal Revamp** | A cleaner admin portal for the B2B operations desk, with shared action queues separate from void and refund, plus a manager workload view across regions | Requirements written, demo built |
-| 06 | **AI WhatsApp Lead Generator** | Qualifies inbound WhatsApp enquiries and messages opted-in contacts on the Meta WhatsApp Cloud API | In build |
-
-</details>
-
----
-
-## 🎫 Travel documents: certifications
-
-| | Certification | Issuer | Earned |
-|:---:|---|---|---|
-| 🏅 | [Professional Scrum Product Owner I (PSPO I)](https://scrum.org/certificates/1296297) | Scrum.org | Feb 2026 |
-| 🏅 | DevOps Engineer Expert | Microsoft | Sep 2025 |
-| 🏅 | Azure Developer Associate | Microsoft | Sep 2025 |
-| 🏅 | Azure AI Engineer Associate | Microsoft | Aug 2025 |
-| 🎓 | [AI Fluency: Framework & Foundations](https://anthropic.skilljar.com/ai-fluency-framework-foundations) | Anthropic Education | 2026 |
-| 🎓 | AI Skills Passport | Microsoft Elevate with EY | 2026 |
-
----
-
-<p align="center">
-  <b><i>Every journey takes you somewhere new.</i></b><br><br>
-  <a href="https://www.linkedin.com/in/aman-khan-4337741a0"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"></a>
-  <a href="mailto:amankhanofficial24@gmail.com"><img src="https://img.shields.io/badge/Get_in_touch-d6ad68?style=for-the-badge&logo=maildotru&logoColor=071729" alt="Email me"></a>
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,java,cs,php,cpp,py&theme=dark" alt="TypeScript, JavaScript, Java, C#, PHP, C++, Python">
+  <br>
+  <img src="https://skillicons.dev/icons?i=nodejs,react,postgres,docker,githubactions,azure,aws,postman&theme=dark" alt="Node.js, React, PostgreSQL, Docker, GitHub Actions, Azure, AWS, Postman">
 </p>
 
-<p align="center"><sub>ARRIVALS · AK 2026 · DXB · BELT 06 · ALL BAGS DELIVERED</sub></p>
+SQL · REST · SOAP/XML · Azure DevOps · JIRA · Agile/Scrum
+
+---
+
+## Certifications
+
+| Certification | Issuer | Year |
+|---|---|---|
+| [Professional Scrum Product Owner I (PSPO I)](https://scrum.org/certificates/1296297) | Scrum.org | 2026 |
+| DevOps Engineer Expert | Microsoft | 2025 |
+| Azure Developer Associate | Microsoft | 2025 |
+| Azure AI Engineer Associate | Microsoft | 2025 |
+| [AI Fluency: Framework & Foundations](https://anthropic.skilljar.com/ai-fluency-framework-foundations) | Anthropic Education | 2026 |
+| AI Skills Passport | Microsoft Elevate with EY | 2026 |
+
+## Connect
+
+**Open to:** QA Engineer, Product Owner and Product Analyst roles in airline and travel technology.
+
+Reach me on [LinkedIn](https://www.linkedin.com/in/aman-khan-4337741a0) or by [email](mailto:amankhanofficial24@gmail.com).

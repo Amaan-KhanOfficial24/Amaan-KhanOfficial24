@@ -1,8 +1,10 @@
 # Hi, I'm Aman Khan 👋
 
-**Product & Fare Analyst · Airline Distribution (NDC / GDS / LCC) · UAE**
+**Product Owner · Product Analyst · QA Engineer · Airline Technology · UAE**
 
-I build and test the systems that sell airline tickets: B2B travel portals, airline NDC and GDS integrations, and the fare, refund and reissue logic behind them. Lately I've been using AI to automate the manual work in travel operations.
+I build and test the systems that sell and service airline tickets: B2B travel portals, airline NDC and GDS integrations, and the fare, refund, reissue and disruption logic behind them. Lately I've been using AI to automate the manual work in travel operations.
+
+**Roles I work in:** Product Owner · Product Analyst · Fare Analyst · QA Engineer / QA Lead
 
 ---
 
@@ -10,6 +12,7 @@ I build and test the systems that sell airline tickets: B2B travel portals, airl
 
 - **Airline distribution:** Amadeus, Sabre, Travelport Galileo and NDC APIs (IATA 21.3), through platforms such as TPConnects, Accelya and Farelogix
 - **Airline integrations, end to end:** shopping, booking, ticketing, void, refund, reissue, SSRs, order change notifications and queue handling
+- **Airline systems:** PSS (reservations, inventory, ticketing), DCS (check-in and departure control), and IROPS (schedule changes, cancellations, re-accommodation, involuntary refunds and reissues)
 - **LCC airlines:** flydubai, Air Arabia, flynas, flyadeal, IndiGo, Air India Express and others
 - **Product and QA leadership:** I own requirements and lead QA teams for a B2B portal serving the GCC, UK and African markets
 - **Applied AI:** LLM agents that read airline content and turn it into data that code can calculate with
@@ -29,6 +32,8 @@ I build and test the systems that sell airline tickets: B2B travel portals, airl
 
 **Travel tech:** Amadeus · Sabre · Galileo · NDC (IATA 21.3) · TPConnects · Accelya · Farelogix
 
+**Airline domain:** PSS · DCS · IROPS · Fare rules (ATPCO categories) · Refunds and reissues · EMDs and ancillaries · Queue management
+
 **Cloud and AI:**
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
 ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat&logo=azuredevops&logoColor=white)
@@ -43,7 +48,9 @@ I build and test the systems that sell airline tickets: B2B travel portals, airl
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
 
-**Product and QA:** Scrum · requirements and PRDs · API testing · test planning · release sign-off
+**Product:** Scrum · backlog ownership · requirements and PRDs · user stories and acceptance criteria · stakeholder demos
+
+**QA:** API testing · integration and end-to-end testing · test planning · defect triage · release sign-off
 
 ---
 

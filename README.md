@@ -105,7 +105,6 @@ These are concepts and requirement sets, not public code.
 
 | Concept | Problem → solution | Stage |
 |---|---|---|
-| Zone-Based Cheap Route Finder | Single-provider search misses cheaper combinations → combine one-way fares across airlines and providers (virtual interlining), pre-cached by zone, with minimum connecting time rules | Design handed to the dev team: 18-sheet data workbook, wireframes, interactive demo |
 | Fare-Drop Monitoring | Fare drops after ticketing are missed money → watch issued GDS tickets and alert OPS when the saving clears AED 200 after reissue charges | Proposed |
 | OPS MidOffice Portal | OPS work is buried among confirmed tickets → shared action queues for failed bookings, reissue and SSR requests, plus a manager workload view | Requirements written, demo built |
 | AI WhatsApp Lead Generator | Travel enquiries need manual qualifying → AI qualifies them on the Meta WhatsApp Cloud API | In build |
@@ -142,6 +141,18 @@ When a fare disappears, the replacement rule is deterministic, never the AI's ju
 if (candidate.cabin !== original.cabin) return false;
 if (candidate.baggage.checked < original.baggage.checked) return false; // never silently drop bags
 // same origin, destination and date, within 3 hours, no extra stops
+```
+
+### [Virtual Interlining Engine](https://github.com/Amaan-KhanOfficial24/virtual-interlining-engine): zone-based cheapest-route search
+A GDS only shows itineraries that airlines have agreed to sell together, so it misses cheaper trips built from separate LCC tickets, for example SHJ → IST (G9) → BGY (PC) → CDG (FR). This engine collapses the world's airports into 42 routing zones and prunes GCC to Europe down to 6 transit zones. It then runs Dijkstra and Yen's K-shortest paths on a hub fare graph, and rejects any route that breaks MCT plus self-transfer buffers, cross-airport transfer times or transit visa rules.
+
+`Python` `Graph algorithms` `pytest` `GitHub Actions` · My own concept: design, 18-sheet data model and interactive prototypes, with a tested Python reference core.
+
+```text
+$ python -m vi_engine AUH LHR
+Transit zones searched (6 of 42): Turkey, W. Europe core, Paris metro, Iberia, E. Europe, Italy
+1. $240  AUH -> IST -> BUD -> LHR  (G9 $95 + PC $65 + W6 $80)
+2. $295  AUH -> LHR  (EY $295)
 ```
 
 ### Fare Rules AI: reissue and refund charges from live airline rules · *private, demo on request*

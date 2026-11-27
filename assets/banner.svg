@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Aman Khan, from code to airline">
+  <defs>
+    <radialGradient id="bg" cx="70%" cy="20%" r="120%">
+      <stop offset="0" stop-color="#123456"/>
+      <stop offset="0.6" stop-color="#071729"/>
+    </radialGradient>
+    <linearGradient id="route" x1="0" x2="1">
+      <stop offset="0" stop-color="#d6ad68" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#d6ad68"/>
+      <stop offset="1" stop-color="#d6ad68" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <g stroke="#f3f5f7" stroke-opacity="0.05">
+    <path d="M0 60H1200M0 120H1200M0 180H1200M0 240H1200"/>
+    <path d="M200 0V300M400 0V300M600 0V300M800 0V300M1000 0V300"/>
+  </g>
+  <text x="60" y="70" font-family="Menlo, Consolas, monospace" font-size="15" letter-spacing="4" fill="#8999aa">01 · THE CODE · OPEN TO OPPORTUNITIES · UAE</text>
+  <text x="60" y="150" font-family="Georgia, 'Times New Roman', serif" font-size="68" fill="#f3f5f7">From code</text>
+  <text x="60" y="218" font-family="Georgia, 'Times New Roman', serif" font-size="68" font-style="italic" fill="#d6ad68">to airline.</text>
+  <text x="60" y="262" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#b9c3cf">Aman Khan · QA Lead &amp; Product Owner · Airline distribution: GDS · NDC · LCC</text>
+  <path d="M640 210 Q 860 40 1110 150" fill="none" stroke="url(#route)" stroke-width="2" stroke-dasharray="6 8"/>
+  <circle cx="640" cy="210" r="5" fill="#d6ad68"/>
+  <circle cx="1110" cy="150" r="5" fill="#d6ad68"/>
+  <text x="612" y="240" font-family="Menlo, Consolas, monospace" font-size="22" font-weight="bold" fill="#ecd3a4">DXB</text>
+  <text x="1086" y="185" font-family="Menlo, Consolas, monospace" font-size="22" font-weight="bold" fill="#ecd3a4">NXT</text>
+  <g transform="translate(905 92) rotate(18)">
+    <path d="M-22 0 L22 0 M4 0 L-6 -16 M4 0 L-6 16 M-16 0 L-22 -7 M-16 0 L-22 7" stroke="#f3f5f7" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+  </g>
+  <g font-family="Menlo, Consolas, monospace" font-size="13" fill="#9fd9b7" opacity="0.85">
+    <text x="1140" y="268" text-anchor="end">OrderCreate 201 · Regression PASS</text>
+  </g>
+</svg>

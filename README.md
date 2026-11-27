@@ -176,14 +176,24 @@ SQL · REST · SOAP/XML · Azure DevOps · JIRA · Agile/Scrum
 
 ## Certifications
 
-| Certification | Issuer | Year |
-|---|---|---|
-| [Professional Scrum Product Owner I (PSPO I)](https://scrum.org/certificates/1296297) | Scrum.org | 2026 |
-| DevOps Engineer Expert | Microsoft | 2025 |
-| Azure Developer Associate | Microsoft | 2025 |
-| Azure AI Engineer Associate | Microsoft | 2025 |
-| [AI Fluency: Framework & Foundations](https://anthropic.skilljar.com/ai-fluency-framework-foundations) | Anthropic Education | 2026 |
-| AI Skills Passport | Microsoft Elevate with EY | 2026 |
+<p align="center">
+  <img src="assets/certs/pspo-1.png" alt="Professional Scrum Product Owner I (PSPO I)" height="96">&nbsp;
+  <img src="assets/certs/azure-devops-engineer-expert.png" alt="DevOps Engineer Expert" height="96">&nbsp;
+  <img src="assets/certs/azure-developer-associate.png" alt="Azure Developer Associate" height="96">&nbsp;
+  <img src="assets/certs/azure-ai-engineer-associate.png" alt="Azure AI Engineer Associate" height="96">&nbsp;
+  <img src="assets/certs/ai-fluency.png" alt="AI Fluency: Framework & Foundations" height="96">&nbsp;
+  <img src="assets/certs/ai-skills-passport.png" alt="AI Skills Passport" height="96">&nbsp;
+</p>
+
+<table>
+  <tr><th>Certification</th><th>Issuer</th><th>Year</th></tr>
+  <tr><td><a href="https://scrum.org/certificates/1296297">Professional Scrum Product Owner I (PSPO I)</a></td><td>Scrum.org</td><td>2026</td></tr>
+  <tr><td>DevOps Engineer Expert</td><td>Microsoft</td><td>2025</td></tr>
+  <tr><td>Azure Developer Associate</td><td>Microsoft</td><td>2025</td></tr>
+  <tr><td>Azure AI Engineer Associate</td><td>Microsoft</td><td>2025</td></tr>
+  <tr><td><a href="https://anthropic.skilljar.com/ai-fluency-framework-foundations">AI Fluency: Framework &amp; Foundations</a></td><td>Anthropic Education</td><td>2026</td></tr>
+  <tr><td>AI Skills Passport</td><td>Microsoft Elevate with EY</td><td>2026</td></tr>
+</table>
 
 ## Connect
 
